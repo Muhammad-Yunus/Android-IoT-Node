@@ -31,12 +31,10 @@
 
 ## Screenshots
 
-> Add real device/emulator captures for all four screens into [`docs/`](docs/) using the filenames below.
-
-| Overview | Live Telemetry | Gateway & Stats | Node Configuration |
-| :---: | :---: | :---: | :---: |
-| ![Overview Screen](docs/overview.png) | ![Live Telemetry Screen](docs/live-telemetry.png) | ![Gateway & Stats Screen](docs/gateway-stats.png) | ![Node Configuration Screen](docs/node-config.png) |
-| Compass gimbal, GPS Fix & IMU sparkline | Buffer counter, IMU waveform & progress ring | Latency bar chart, mode/auth cards & logs | Sensor toggles, batching & HTTP/MQTT auth |
+| Overview | Live Telemetry | Gateway & Stats | Node Config (Sensors) | Node Config (Protocol) |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Overview Screen](docs/overview.jpg) | ![Live Telemetry Screen](docs/live-telemetry.jpg) | ![Gateway & Stats Screen](docs/gateway-stats.jpg) | ![Node Config Sensors](docs/node-config.jpg) | ![Node Config Protocol](docs/node-config-protocol.jpg) |
+| Compass gimbal, GPS Fix & IMU sparkline | Buffer counter, IMU waveform & progress ring | Latency/status bars, mode/auth cards & logs | Sensor toggles & dynamic sampling interval | Batching mode & HTTP/HTTPS + MQTT/MQTTS |
 
 ---
 
