@@ -1,0 +1,6 @@
+{
+  "name": "IoT Node",
+  "description": "All-in-One IoT Node for GPS and IMU telemetry over HTTP/HTTPS and MQTT/MQTTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
