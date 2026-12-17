@@ -31,10 +31,40 @@
 
 ## Screenshots
 
-| Overview | Live Telemetry | Gateway & Stats | Node Config (Sensors) | Node Config (Protocol) |
-| :---: | :---: | :---: | :---: | :---: |
-| ![Overview Screen](docs/overview.jpg) | ![Live Telemetry Screen](docs/live-telemetry.jpg) | ![Gateway & Stats Screen](docs/gateway-stats.jpg) | ![Node Config Sensors](docs/node-config.jpg) | ![Node Config Protocol](docs/node-config-protocol.jpg) |
-| Compass gimbal, GPS Fix & IMU sparkline | Buffer counter, IMU waveform & progress ring | Latency/status bars, mode/auth cards & logs | Sensor toggles & dynamic sampling interval | Batching mode & HTTP/HTTPS + MQTT/MQTTS |
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <strong>Overview</strong><br />
+      <img src="docs/overview.jpg" alt="Overview Screen" width="230" /><br />
+      <sub>Compass gimbal, GPS Fix &amp; IMU sparkline</sub>
+    </td>
+    <td align="center" width="33%">
+      <strong>Live Telemetry</strong><br />
+      <img src="docs/live-telemetry.jpg" alt="Live Telemetry Screen" width="230" /><br />
+      <sub>Buffer counter, IMU waveform &amp; progress ring</sub>
+    </td>
+    <td align="center" width="33%">
+      <strong>Gateway &amp; Stats</strong><br />
+      <img src="docs/gateway-stats.jpg" alt="Gateway & Stats Screen" width="230" /><br />
+      <sub>Latency/status bars, mode/auth cards &amp; logs</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <strong>Node Config (Sensors)</strong><br />
+      <img src="docs/node-config.jpg" alt="Node Config Sensors" width="230" /><br />
+      <sub>Sensor toggles &amp; dynamic sampling interval</sub>
+    </td>
+    <td align="center" width="33%">
+      <strong>Node Config (Protocol)</strong><br />
+      <img src="docs/node-config-protocol.jpg" alt="Node Config Protocol" width="230" /><br />
+      <sub>Batching mode &amp; HTTP/HTTPS + MQTT/MQTTS</sub>
+    </td>
+    <td align="center" width="33%"></td>
+  </tr>
+</table>
+</div>
 
 ---
 
